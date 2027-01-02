@@ -13,15 +13,15 @@
 
 <h2><img alt="" src="assets/ic-sobre.svg" height="30" align="absmiddle"/>&nbsp; Sobre mim</h2>
 
-Desenvolvedor **Full Stack Pleno** em Maceió/AL, com mais de 10 anos de vivência em uma operadora de planos de saúde: comecei no atendimento, passei por Projetos & Processos e hoje desenvolvo os sistemas que rodam a operação.
+Desenvolvedor **Full Stack Pleno** em Maceió/AL, com mais de 10 anos de vivência em saúde suplementar: comecei no atendimento, passei por Projetos & Processos e hoje desenvolvo sistemas, integrações e APIs para a área da saúde.
 
-Na **Smile Saúde** atuo como PJ, 100% remoto, e respondo pelo desenvolvimento, pela arquitetura e pela sustentação dos sistemas integrados ao ERP **Solus (Oracle)**:
+Atuo como PJ, 100% remoto, com desenvolvimento, integração e sustentação de software:
 
-- **Sistema clínico** em produção em 5 unidades, com mais de 1.000 atendimentos por dia
-- **Plataforma de gestão** desenvolvida do zero, com régua de cobrança automática e assistentes de IA
-- **Terapias Especiais**, módulo da regulação em que uma IA lê o pedido médico e aponta divergências
+- **Sistemas web** novos e legados, com React, Next.js, TypeScript, PHP, Laravel e Python
+- **APIs e integrações** REST e SOAP com ERP, aplicativos e serviços de terceiros
+- **Banco de dados e infraestrutura** com Oracle, MySQL, PostgreSQL, Docker e AWS
 
-Trabalho do banco de dados à interface e ao ambiente de produção, com foco em integrações (REST, SOAP e TISS), automação e IA aplicada à operação. Fora da Smile, sou sócio-fundador da **M2D Tech Solutions**, onde desenvolvemos produtos próprios para saúde e gestão.
+Também sou sócio-fundador da **M2D Tech Solutions**, onde desenvolvemos produtos próprios para saúde e gestão.
 
 Busco desafios em healthtechs, operadoras e empresas de sistemas para saúde.
 
@@ -41,7 +41,7 @@ Busco desafios em healthtechs, operadoras e empresas de sistemas para saúde.
   <img alt="→" src="assets/seta.svg" align="absmiddle"/>
   <img alt="2025: Desenvolvimento" src="assets/etapa-2025.svg" align="absmiddle"/>
   <br/>
-  <sub>10 anos na mesma operadora de saúde: do atendimento ao desenvolvimento dos sistemas</sub>
+  <sub>Mais de 10 anos em saúde suplementar: do atendimento ao desenvolvimento de sistemas</sub>
 </p>
 
 <table>
@@ -52,11 +52,11 @@ Busco desafios em healthtechs, operadoras e empresas de sistemas para saúde.
       <img alt="Atual" src="assets/atual.svg"/>
     </td>
     <td valign="top">
-      <b>Desenvolvedor Full Stack Pleno</b> · Smile Saúde
+      <b>Desenvolvedor Full Stack Pleno</b> · Operadora de planos de saúde
       <ul>
-        <li>Evolução e sustentação do sistema clínico, da plataforma de gestão e do módulo de Terapias Especiais (regulação)</li>
-        <li>APIs REST, integrações SOAP e rotinas no Oracle do ERP Solus</li>
-        <li>Site institucional, aplicativo da operadora e CI/CD com Docker, AWS e Cloudflare</li>
+        <li>Desenvolvimento, integração e sustentação de sistemas web e de APIs para aplicativo</li>
+        <li>Integrações REST e SOAP com ERP e serviços de terceiros</li>
+        <li>Oracle, MySQL e PostgreSQL, Docker, CI/CD e AWS</li>
       </ul>
     </td>
   </tr>
@@ -94,11 +94,10 @@ Busco desafios em healthtechs, operadoras e empresas de sistemas para saúde.
     <td valign="top">
       <b>Desenvolvedor Full Stack</b> · Smile Saúde
       <ul>
-        <li>Único dev do setor: decisões técnicas, arquitetura e sustentação dos sistemas, integrados ao ERP Solus (Oracle)</li>
-        <li>Sistema clínico em 5 unidades, com +1.000 atendimentos/dia e guias TISS integradas ao Solus</li>
-        <li>Plataforma de gestão desenvolvida do zero: faturamento, financeiro, assistencial e carteira, com régua de cobrança automática e assistentes de IA</li>
-        <li>Módulo de Terapias Especiais com IA: oncológicos, imunobiológicos e medicamentos de alto custo</li>
-        <li>De mar. a dez. de 2026, também em contrato temporário remoto, em paralelo, na manutenção e evolução dos sistemas, do site e do aplicativo</li>
+        <li>Responsável por decisões técnicas, arquitetura e sustentação de sistemas web da área da saúde</li>
+        <li>Desenvolvimento full stack com PHP, Laravel, Python, React e Next.js</li>
+        <li>Recursos com inteligência artificial e automação de processos</li>
+        <li>Pipelines de CI/CD com Docker e hospedagem em nuvem</li>
       </ul>
     </td>
   </tr>
@@ -201,32 +200,15 @@ Busco desafios em healthtechs, operadoras e empresas de sistemas para saúde.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img alt="" src="assets/ic-p-gestao.svg" height="30" align="absmiddle"/>&nbsp; Plataforma de Gestão Smile Saúde</h3>
-      <p>Sistema interno desenvolvido do zero e integrado ao Solus para faturamento, financeiro, assistencial e análise da carteira. Régua de cobrança automática via push, WhatsApp, e-mail e SMS, assistentes de IA para consultas em linguagem natural e monitoramento em tempo real do uso do app.</p>
-      <img alt="Python" src="assets/python.svg" height="27"/>
-      <img alt="FastAPI" src="assets/fastapi.svg" height="27"/>
-      <img alt="React" src="assets/react.svg" height="27"/>
-      <img alt="Next.js" src="assets/nextjs.svg" height="27"/>
-      <img alt="TypeScript" src="assets/typescript.svg" height="27"/>
-      <img alt="MySQL" src="assets/mysql.svg" height="27"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img alt="" src="assets/ic-p-clinico.svg" height="30" align="absmiddle"/>&nbsp; Sistema Clínico Smile Saúde</h3>
-      <p>Usado em cinco unidades, com mais de 1.000 atendimentos por dia: agendamento, recepção, senhas digitais, totem de autoatendimento, painéis de chamada, atendimento médico e prontuário. Guias padrão TISS integradas ao Solus, validação facial com a Biodoc e geolocalização.</p>
+      <h3><img alt="" src="assets/ic-p-clinico.svg" height="30" align="absmiddle"/>&nbsp; Sistemas para saúde</h3>
+      <p>Desenvolvimento, integração e sustentação de sistemas web, aplicativo e APIs para uma operadora de planos de saúde, do banco de dados à interface. O nome do cliente e os detalhes dos sistemas são confidenciais.</p>
       <img alt="PHP" src="assets/php.svg" height="27"/>
       <img alt="Laravel" src="assets/laravel.svg" height="27"/>
+      <img alt="Python" src="assets/python.svg" height="27"/>
+      <img alt="React" src="assets/react.svg" height="27"/>
+      <img alt="Next.js" src="assets/nextjs.svg" height="27"/>
       <img alt="Oracle" src="assets/oracle.svg" height="27"/>
       <img alt="AWS" src="assets/aws.svg" height="27"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img alt="" src="assets/ic-p-terapias.svg" height="30" align="absmiddle"/>&nbsp; Terapias Especiais · Regulação</h3>
-      <p>Módulo da plataforma de gestão para acompanhar tratamentos oncológicos, imunobiológicos e medicamentos de alto custo: ciclos e próximas aplicações, guias e auditoria do Solus em tempo real, custo realizado x projetado e previsão de compras. Uma IA lê o pedido médico e aponta divergências com o cadastro e o histórico de guias.</p>
-      <img alt="Python" src="assets/python.svg" height="27"/>
-      <img alt="FastAPI" src="assets/fastapi.svg" height="27"/>
-      <img alt="Oracle" src="assets/oracle.svg" height="27"/>
-      <img alt="LLMs" src="assets/llms.svg" height="27"/>
     </td>
     <td width="50%" valign="top">
       <h3><img alt="" src="assets/ic-p-m2d.svg" height="30" align="absmiddle"/>&nbsp; Ecossistema M2D Tech Solutions</h3>
